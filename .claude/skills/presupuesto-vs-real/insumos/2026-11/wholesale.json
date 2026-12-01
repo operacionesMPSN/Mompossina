@@ -43,20 +43,20 @@
   "channel": "nacional",
   "date": "2026-11-05",
   "value": 2471344,
-  "units": 36,
+  "units": 35,
   "invoice": "RFEL8473",
   "partner": "Creemos que todo es posible SAS (Wanitta)",
-  "note": "Subtotal sin IVA, sin descuento",
+  "note": "Subtotal sin IVA (incluye $12,604 de envío); 35 prendas",
   "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
  },
  {
   "channel": "nacional",
   "date": "2026-11-11",
   "value": 3319378,
-  "units": 43,
+  "units": 42,
   "invoice": "RFEL8477",
   "partner": "Nathalie Toro Ruiz",
-  "note": "Subtotal sin IVA, sin descuento",
+  "note": "Subtotal sin IVA (incluye $57,143 de envío); 42 prendas",
   "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
  },
  {
@@ -133,10 +133,10 @@
   "channel": "nacional",
   "date": "2026-11-25",
   "value": 2269409,
-  "units": 43,
+  "units": 40,
   "invoice": "RFEL8495",
   "partner": "18 Razones SAS (Casa Viva)",
-  "note": "Subtotal sin IVA, sin descuento",
+  "note": "Subtotal sin IVA (incluye $37,813 de envío); 40 prendas",
   "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
  },
  {

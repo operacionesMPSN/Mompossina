@@ -4,9 +4,9 @@
   "invoice": "RFEL8481",
   "category": "PAC",
   "partner": "Anatomikos S.A. de C.V.",
-  "description": "Paquete completo (PAC) — 421 prendas",
+  "description": "Paquete completo (PAC) — 419 prendas",
   "value": 34480758,
-  "units": 421,
+  "units": 419,
   "note": "USD 10.458 (mercancía USD 9.658 + flete y seguro USD 800, CIP) × TRM 3.297,07. Noviembre no tiene pacEnMeta: queda fuera del cumplimiento.",
   "carpeta": "11. NOVIEMBRE (hellosales@)/PAQUETE COMPLETO"
  },
@@ -15,39 +15,43 @@
   "invoice": "RFEL8482",
   "category": "CONSIGNACION",
   "partner": "Cristalina Swimwear (Miami)",
-  "description": "Remisión en consignación — 36 prendas",
+  "description": "Remisión en consignación — 34 prendas",
   "value": 2637656,
   "note": "USD 800 × TRM 3.297,07; trámite de exportación, no es venta",
-  "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REMISIONES"
+  "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REMISIONES",
+  "units": 34
  },
  {
   "date": "2026-11-14",
   "invoice": "RFEL8486",
   "category": "CONSIGNACION",
   "partner": "Cristalina Swimwear (Miami)",
-  "description": "Remisión en consignación — 108 prendas",
+  "description": "Remisión en consignación — 106 prendas",
   "value": 3297070,
   "note": "USD 1.000 × TRM 3.297,07. Reemplaza RFEL8483 (anulada con NC60). Solo en la carpeta vieja FACTURA EXPOR: pendiente de mover a la estructura nueva",
-  "carpeta": "FACTURA EXPOR (carpeta vieja)"
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "units": 106
  },
  {
   "date": "2026-11-14",
   "invoice": "RFEL8487",
   "category": "CONSIGNACION",
   "partner": "Cristalina Swimwear (Miami)",
-  "description": "Remisión en consignación — 96 prendas",
+  "description": "Remisión en consignación — 94 prendas",
   "value": 3264099,
   "note": "USD 990 × TRM 3.297,07. Reemplaza RFEL8484 (anulada con NC61). Solo en la carpeta vieja FACTURA EXPOR: pendiente de mover a la estructura nueva",
-  "carpeta": "FACTURA EXPOR (carpeta vieja)"
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "units": 94
  },
  {
   "date": "2026-11-27",
   "invoice": "RFEL8499",
   "category": "CONSIGNACION",
   "partner": "Cristalina Swimwear (Miami)",
-  "description": "Remisión en consignación — 63 prendas",
+  "description": "Remisión en consignación — 61 prendas",
   "value": 3630890,
   "note": "USD 1.000 × TRM 3.630,89; trámite de exportación, no es venta",
-  "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REMISIONES"
+  "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REMISIONES",
+  "units": 61
  }
 ]
