@@ -1,15 +1,5 @@
 [
  {
-  "channel": "nacional",
-  "date": "2026-11-05",
-  "value": 2471344,
-  "units": 36,
-  "invoice": "RFEL8473",
-  "partner": "Creemos que todo es posible SAS (Wanitta)",
-  "note": "Subtotal sin IVA, sin descuento",
-  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
- },
- {
   "channel": "internacional",
   "date": "2026-11-04",
   "value": 1127603,
@@ -28,6 +18,136 @@
   "partner": "Siete Mares CA",
   "note": "USD 664,25 × TRM 3.235,59; asesoría de diseño, sin prendas — cuenta como venta real por estar en FIRME",
   "carpeta": "11. NOVIEMBRE (hellosales@)/FIRME"
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-11-24",
+  "value": 13878048,
+  "units": 0,
+  "invoice": "RFEL8492",
+  "partner": "Cristalina Swimwear (Miami)",
+  "note": "USD 3.959,50 × TRM 3.505,00; reporte de ventas en consignación (descrita como servicio, sin detalle de prendas) — cuenta como venta real por la carpeta",
+  "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REPORTE DE VENTAS"
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-11-25",
+  "value": 700446,
+  "units": 0,
+  "invoice": "RFEL8494",
+  "partner": "Anatomikos S.A. de C.V.",
+  "note": "USD 195,00 × TRM 3.592,03; servicio sin prendas — cuenta como venta real por estar en FIRME",
+  "carpeta": "11. NOVIEMBRE (hellosales@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-05",
+  "value": 2471344,
+  "units": 36,
+  "invoice": "RFEL8473",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "note": "Subtotal sin IVA, sin descuento",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-11",
+  "value": 3319378,
+  "units": 43,
+  "invoice": "RFEL8477",
+  "partner": "Nathalie Toro Ruiz",
+  "note": "Subtotal sin IVA, sin descuento",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-11",
+  "value": 14103324,
+  "units": 172,
+  "invoice": "RFEL8478",
+  "partner": "Falabella de Colombia SAS",
+  "note": "Reporte de ventas en consignación; subtotal sin IVA",
+  "carpeta": "11. NOVIEMBRE (comercial@)/CONSIGNACIÓN/REPORTE DE VENTAS"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-24",
+  "value": 74202,
+  "units": 0,
+  "invoice": "RFEL8488",
+  "partner": "Falabella de Colombia SAS",
+  "note": "'Servicio de descuento no autorizado', sin prendas; cuenta por estar en REPORTE DE VENTAS",
+  "carpeta": "11. NOVIEMBRE (comercial@)/CONSIGNACIÓN/REPORTE DE VENTAS"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-24",
+  "value": 8542966,
+  "units": 118,
+  "invoice": "RFEL8489",
+  "partner": "Patopati SAS",
+  "note": "Subtotal 13.143.025 − descuento 4.600.059, sin IVA",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-24",
+  "value": -2861202,
+  "units": -38,
+  "invoice": "NC62",
+  "partner": "Patopati SAS",
+  "note": "Devolución sobre RFEL8386 (sep): subtotal 4.401.849 − descuento 1.540.647, sin IVA",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": 6769008,
+  "units": 101,
+  "invoice": "RFEL8493",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "note": "Subtotal sin IVA, sin descuento",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": -1689832,
+  "units": -25,
+  "invoice": "NC63",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "note": "Devolución sobre RFEL8324 (sep), sin IVA",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": -166235,
+  "units": -3,
+  "invoice": "NC64",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "note": "Devolución sobre RFEL8425 (oct), sin IVA",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": 2269409,
+  "units": 43,
+  "invoice": "RFEL8495",
+  "partner": "18 Razones SAS (Casa Viva)",
+  "note": "Subtotal sin IVA, sin descuento",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-27",
+  "value": 5308706,
+  "units": 81,
+  "invoice": "RFEL8500",
+  "partner": "Dulce Menta SAS",
+  "note": "Reporte de ventas en consignación; subtotal 9.520.924 − descuento 4.212.218, sin IVA",
+  "carpeta": "11. NOVIEMBRE (comercial@)/CONSIGNACIÓN/REPORTE DE VENTAS"
  },
  {
   "channel": "nacional",
@@ -65,6 +185,156 @@
   "value": 117563,
   "units": 1,
   "invoice": "#35268",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-15",
+  "value": 117563,
+  "units": 1,
+  "invoice": "#35336",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-16",
+  "value": 63360,
+  "units": 1,
+  "invoice": "#35348",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-19",
+  "value": 117563,
+  "units": 1,
+  "invoice": "#35372",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-19",
+  "value": 109159,
+  "units": 1,
+  "invoice": "#35381",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-20",
+  "value": 113276,
+  "units": 2,
+  "invoice": "#35491",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-23",
+  "value": 94050,
+  "units": 1,
+  "invoice": "#35634",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-24",
+  "value": 87327,
+  "units": 1,
+  "invoice": "#35650",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-26",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35771",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-28",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35863",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-28",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35901",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-29",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35940",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-29",
+  "value": 94050,
+  "units": 1,
+  "invoice": "#35959",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-30",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35971",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-30",
+  "value": 87327,
+  "units": 1,
+  "invoice": "#35972",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-30",
+  "value": 98084,
+  "units": 1,
+  "invoice": "#36005",
   "partner": "Falabella (marketplace vía Shopify)",
   "carpeta": "Shopify (Falabella marketplace)",
   "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
