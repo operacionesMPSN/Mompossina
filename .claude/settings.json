@@ -4,7 +4,19 @@
       "mcp__claude_ai_Composio_Mompossina__COMPOSIO_REMOTE_WORKBENCH",
       "mcp__claude_ai_Composio_Mompossina__COMPOSIO_MULTI_EXECUTE_TOOL",
       "mcp__claude_ai_Composio_Mompossina__COMPOSIO_SEARCH_TOOLS",
-      "mcp__claude_ai_Composio_Mompossina__COMPOSIO_GET_TOOL_SCHEMAS"
+      "mcp__claude_ai_Composio_Mompossina__COMPOSIO_GET_TOOL_SCHEMAS",
+      "mcp__Composio_Mompossina__COMPOSIO_REMOTE_WORKBENCH",
+      "mcp__Composio_Mompossina__COMPOSIO_MULTI_EXECUTE_TOOL",
+      "mcp__Composio_Mompossina__COMPOSIO_SEARCH_TOOLS",
+      "mcp__Composio_Mompossina__COMPOSIO_GET_TOOL_SCHEMAS",
+      "mcp__Floox__list_accounts",
+      "mcp__Floox__search_read",
+      "mcp__Floox__read_records",
+      "mcp__Floox__count_records",
+      "mcp__Floox__list_fields",
+      "mcp__Floox__create_record",
+      "mcp__Floox__update_record",
+      "mcp__Floox__execute_method"
     ]
   }
 }
